@@ -157,8 +157,8 @@ export default function TradesPage() {
         {[
           { id: "ALL", label: "전체 주문" },
           { id: "FILLED", label: "체결 완료" },
-          { id: "OPEN", label: "미체결 대기" },
-          { id: "CANCELLED", label: "취소/에러" },
+          { id: "OPEN", label: "체결 대기" },
+          { id: "CANCELLED", label: "취소 내역" },
         ].map(tab => (
           <button
             key={tab.id}
@@ -237,7 +237,7 @@ export default function TradesPage() {
                     )}
                     {trade.status === "OPEN" && (
                       <span className="inline-flex items-center gap-1.5 text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md text-xs font-bold border border-amber-500/20">
-                        <Clock className="w-3.5 h-3.5" /> 미체결 대기
+                        <Clock className="w-3.5 h-3.5" /> 체결 대기
                       </span>
                     )}
                     {trade.status === "CANCELLED" && (

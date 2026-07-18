@@ -13,7 +13,7 @@ const NAV_ITEMS = [
   { href: "/anomaly-trading", label: "펌프 감지", icon: Siren },
   { href: "/portfolio", label: "코인 지갑", icon: Layers },
   { href: "/self-learning", label: "모델 학습", icon: Brain },
-  { href: "/strategy", label: "매매 설정", icon: Target },
+  { href: "/strategy", label: "투자 성향", icon: Target },
   { href: "/trades", label: "체결 내역", icon: ArrowRightLeft },
   { href: "/api-keys", label: "API 관리", icon: Cpu },
   { href: "/settings", label: "환경설정", icon: Settings },
